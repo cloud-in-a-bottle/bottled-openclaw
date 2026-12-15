@@ -1,5 +1,5 @@
-# Pinned by digest for reproducible builds (tag 2026.11.1); bump to upgrade.
-FROM ghcr.io/openclaw/openclaw:2026.11.1@sha256:db0e0809fbd0df375445e9eea8daf2a278ac7ac3a263fa6bfce8fb344ad3ad77
+# Pinned by digest for reproducible builds (tag 2026.12.4); bump to upgrade.
+FROM ghcr.io/openclaw/openclaw:2026.12.4@sha256:390647b005178da03112c382fcfc93a8fac82b3f08603ba13de32b717bdb4cf9
 
 USER root
 
